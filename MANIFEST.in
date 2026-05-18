@@ -1,0 +1,4 @@
+include README.md
+include LICENSE
+recursive-include runtime_intelligence/prompts *.md
+recursive-include examples *.py
